@@ -1,9 +1,8 @@
 ![Akshay Chaitanya | Marine Science Portfolio](banner.gif)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=168AAD&center=true&vCenter=true&width=600&lines=Marine+Biology;Elasmobranch+Conservation;Spatial+Ecology;Ecological+Data+Science" alt="Research interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1800&color=315E6E&center=true&vCenter=true&width=750&lines=Exploring+life+beneath+the+surface;From+field+observations+to+scientific+discovery;Connecting+ecology%2C+data+and+conservation;Understanding+the+ocean%2C+one+dataset+at+a+time" alt="Marine science research and conservation" />
 </p>
-
 Master of Marine Biology student at James Cook University, Australia, with research interests in marine megafauna, elasmobranch conservation, and human–wildlife interactions.
 
 Work integrates field-based ecological observations, spatial analysis, bioinformatics, and reproducible computational workflows to investigate marine ecosystems and conservation challenges.
