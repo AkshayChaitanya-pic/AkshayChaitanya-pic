@@ -1,6 +1,8 @@
-# Akshay Chaitanya
+![Akshay Chaitanya | Marine Science Portfolio](banner.png)
 
-**Marine Biology | Conservation Science | Spatial Ecology**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=168AAD&center=true&vCenter=true&width=600&lines=Marine+Biology;Elasmobranch+Conservation;Spatial+Ecology;Ecological+Data+Science" alt="Research interests" />
+</p>
 
 Master of Marine Biology student at James Cook University, Australia, with research interests in marine megafauna, elasmobranch conservation, and human–wildlife interactions.
 
