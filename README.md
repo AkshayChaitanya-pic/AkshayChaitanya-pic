@@ -1,4 +1,4 @@
-![Akshay Chaitanya | Marine Science Portfolio](banner.png)
+![Akshay Chaitanya | Marine Science Portfolio](banner.gif)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=168AAD&center=true&vCenter=true&width=600&lines=Marine+Biology;Elasmobranch+Conservation;Spatial+Ecology;Ecological+Data+Science" alt="Research interests" />
