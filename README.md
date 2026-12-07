@@ -1,16 +1,56 @@
-## Hi there 👋
+# Akshay Chaitanya
 
-<!--
-**AkshayChaitanya-pic/AkshayChaitanya-pic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Marine Biology | Conservation Science | Spatial Ecology**
 
-Here are some ideas to get you started:
+Master of Marine Biology student at James Cook University, Australia, with research interests in marine megafauna, elasmobranch conservation, and human–wildlife interactions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Work integrates field-based ecological observations, spatial analysis, bioinformatics, and reproducible computational workflows to investigate marine ecosystems and conservation challenges.
+
+[Academic Portfolio](https://sites.google.com/view/the-boggle/home)
+
+---
+
+## Research & Professional Experience
+
+- **Marine Megafauna Research**: Guitarfish occurrence documentation, fisheries interactions, and spatial exposure assessment.
+- **Fisheries Research**: Volunteered on an FRDC sea snake bycatch project, supporting species identification, morphometric measurements, and data management.
+- **Marine Mammal Research Training**: Shore-based surveys, species identification, and stranding response training.
+- **Biodiversity Monitoring**: Founder of the Nature Nexus Project and WildTide, supporting citizen science, biodiversity documentation, and coastal field surveys.
+- **Scientific Photography & Communication**: Wildlife documentation, marine conservation photography, and visual communication of ecological research.
+
+
+## Selected Projects
+
+| Project | Research Focus |
+| :--- | :--- |
+| [Guitarfish on the Grid](https://github.com/AkshayChaitanya-pic/guitarfish-on-the-grid) | Spatial assessment of potential guitarfish exposure to trawl fisheries in northern Australia |
+| [Beneath the Band](https://github.com/AkshayChaitanya-pic/Beneath-the-band) | Genome-resolved metagenomic analysis of coral black band disease |
+| [Google Earth Engine – Marine Science](https://github.com/AkshayChaitanya-pic/google-earth-engine-marine-science) | Geospatial analysis, marine ecosystem mapping and environmental change detection |
+| [Data Wrangling in R](https://github.com/AkshayChaitanya-pic/Data_wrangling_in_R) | Reproducible ecological data cleaning, multi-source integration, environmental data processing and statistical summaries using estuarine fish survey data |
+
+
+## Technical Competencies
+
+| Domain | Tools & Methods |
+| :--- | :--- |
+| Programming | R, Python, JavaScript, Bash |
+| Data Science | Data wrangling, cleaning, transformation, relational joins, statistical summaries and visualisation |
+| GIS & Remote Sensing | ArcGIS Pro, Google Earth Engine, ENVI, spatial overlays and raster analysis |
+| Bioinformatics | Metagenomics, genome assembly, taxonomic classification, functional annotation and amplicon sequencing analysis |
+| Ecological Research | Biodiversity surveys, morphometrics, species identification and environmental data analysis |
+| Reproducible Research | Git, GitHub, R Markdown, RStudio |
+
+
+## Education
+
+**Master of Marine Biology**
+James Cook University, Australia | 2025–Present
+
+**Bachelor of Science in Botany, Zoology, and Chemistry**
+Andhra University, India | 2021–2024
+
+---
+
+Located in Townsville, Queensland, Australia.
+
+Seeking research collaborations, marine conservation initiatives, and opportunities that integrate ecological and computational science.
